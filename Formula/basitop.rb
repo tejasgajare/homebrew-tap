@@ -8,7 +8,7 @@ class Basitop < Formula
   depends_on arch: :arm64
 
   url "https://github.com/tejasgajare/basitop/releases/download/v#{version}/basitop-aarch64-apple-darwin.tar.gz"
-  sha256 "REPLACE_WITH_SHA256"
+  sha256 "c5e29b314c4936684426e0dc97372a42f0522c008beccd58952b4dcfccb5512a"
 
   def install
     bin.install "basitop"
